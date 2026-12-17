@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Nuttawat Chumpee_ |
+| **Nickname** | _Ken_ |
+| **Student ID** | _692115014_ |
 | **Section** | 701 |
 
 ## How to run
@@ -34,6 +34,9 @@ _Order two items on your page and take a screenshot: save it as `screenshot.png`
 
 _Write 2–3 sentences in your own words: what is the difference between 400 and 404? Why are your orders gone after a restart?_
 
+400 mean bad request ,while 404 mean not found. the order was lost because it was not saved in the file. i learn mostly about express how to use it and without it what happen ,also learn so req.status and the number that shown
+
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+i use gemini as a helper to help understand what i have to do what im missing and why don't this code work. also asking it why does this code work and my one doesnt work. the difinition of the code and what it do
