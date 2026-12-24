@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Nuttawat Chumpee_ |
+| **Nickname** | _ken_ |
+| **Student ID** | _692115014_ |
 | **Section** | 701 |
 
 ## How to run
@@ -33,6 +33,9 @@ _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and 
 
 _Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
 
+<% %> run javascript logic without printing anything, <%= %> output are plain text, <%- %> output are raw HTML. We use partials to avoid repeating the same layout code
+
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+i use gemini to help me learn how to put each function together
